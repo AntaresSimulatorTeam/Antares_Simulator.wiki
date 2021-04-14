@@ -43,3 +43,16 @@ Modulation coefficients for each time-step
 0.43321
 # ...
 ```
+
+## Scenario builder
+```
+[Default Ruleset]
+rw,area,0,oleron = 2
+rw,area,1,oleron = 5
+```
+
+Means that
+* for area called "area", MC year 0, cluster "oleron", TS 2 must be used
+* for area called "area", MC year 1, cluster "oleron", TS 5 must be used (provided it exists)
+
+A new prefix is introduced, which we call **"rw"**. Existing prefixes include "t" for thermal, "h" for hydro, "w" for wind, etc.
