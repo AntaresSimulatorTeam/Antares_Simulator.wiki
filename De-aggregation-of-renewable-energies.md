@@ -11,6 +11,8 @@ INSERT HERE
 * Change GUI to display input data
 
 ## Reference study
+Repository [here](https://github.com/AntaresSimulatorTeam/renewable-studies).
+
 Add a 'renewables' directory with the following contents
 
 ```bash
