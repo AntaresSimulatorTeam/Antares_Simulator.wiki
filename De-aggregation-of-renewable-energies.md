@@ -35,8 +35,11 @@ nominalcapacity = 1000.000000
 ```
 
 ### input/renewables/series/area/oleron/series.txt
+Modulation coefficients for each time-step
+
 ```
-1000
+0.42031
+0.51021
+0.43321
 # ...
-1000
 ```
